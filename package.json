@@ -1,0 +1,24 @@
+{
+  "name": "hospital-appointment-api",
+  "version": "1.0.0",
+  "description": "Hospital Appointment API using Prisma",
+  "main": "index.js",
+  "scripts": {
+    "seed": "npx prisma db seed"
+  },
+  "devDependencies": {
+    "@types/node": "^24.13.3",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@prisma/adapter-mariadb": "^7.10.0",
+    "@prisma/client": "^7.10.0",
+    "mariadb": "^3.5.3",
+    "prisma": "^7.10.0"
+  }
+}
